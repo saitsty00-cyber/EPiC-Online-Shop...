@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EPiC Online Shop</title><style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f2f2f2;
+}
+
+.header{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.card{
+    background:white;
+    width:90%;
+    max-width:400px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    max-width:280px;
+    border-radius:10px;
+}
+
+.price{
+    font-size:40px;
+    color:red;
+    font-weight:bold;
+    margin:15px 0;
+}
+
+.features{
+    text-align:left;
+    line-height:1.8;
+    margin-top:15px;
+}
+
+.btn{
+    display:inline-block;
+    background:green;
+    color:white;
+    padding:14px 25px;
+    border-radius:8px;
+    text-decoration:none;
+    margin-top:20px;
+    font-size:18px;
+}
+
+.footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+</style></head><body><div class="header">
+    <h1>EPiC Online Shop</h1>
+</div><div class="card"><h2>HOCO EQ34 Plus ANC+ENC TWS Headset</h2>
+
+<div class="price">৳909</div>
+
+<div class="features">
+    🎧 ANC + ENC Noise Cancellation<br>
+    🔊 Hi-Fi Audio Quality<br>
+    📞 Crystal Clear Calling<br>
+    🔋 Up to 7 Hours Playback<br>
+    📶 Bluetooth 5.4 Connectivity
+</div>
+
+<a href="#" class="btn">📞 01625168825</a>
+
+</div><div class="footer">
+    📞 01625168825<br>
+    📞 09638539767<br><br>
+    🚚 Home Delivery All Over Bangladesh
+</div></body>
+</html>
